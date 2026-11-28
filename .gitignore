@@ -1,0 +1,24 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints (>100MB, vượt giới hạn GitHub) & TensorBoard logs
+models/
+outputs/tensorboard_logs/
+
+# Dataset ảnh gốc (~840MB, tải riêng)
+train/
+test/
+_removed_duplicates/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
