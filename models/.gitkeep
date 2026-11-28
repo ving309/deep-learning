@@ -1,0 +1,2 @@
+# Thư mục lưu trọng số mô hình.
+# File best_model.pth (CNN tốt nhất theo val_loss) sẽ xuất hiện ở đây sau huấn luyện.

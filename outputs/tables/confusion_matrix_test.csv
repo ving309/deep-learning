@@ -1,0 +1,11 @@
+﻿actual,pred_T-shirt/top,pred_Trouser,pred_Pullover,pred_Dress,pred_Coat,pred_Sandal,pred_Shirt,pred_Sneaker,pred_Bag,pred_Ankle boot
+true_T-shirt/top,918,1,16,12,1,0,51,0,1,0
+true_Trouser,0,996,0,3,1,0,0,0,0,0
+true_Pullover,10,0,919,13,35,0,22,0,1,0
+true_Dress,9,3,2,964,15,0,6,0,1,0
+true_Coat,0,0,17,19,919,0,44,0,1,0
+true_Sandal,0,0,0,0,0,983,0,13,0,4
+true_Shirt,95,0,39,24,38,0,802,0,2,0
+true_Sneaker,0,0,0,0,0,3,0,975,0,22
+true_Bag,0,2,1,0,1,0,2,0,994,0
+true_Ankle boot,0,0,0,0,0,0,0,23,0,977

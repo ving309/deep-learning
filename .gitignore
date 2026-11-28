@@ -1,0 +1,19 @@
+﻿# Dữ liệu gốc (tự động tải khi chạy, file CSV > 100MB vượt giới hạn GitHub)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hệ điều hành / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.lnk
