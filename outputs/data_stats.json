@@ -1,0 +1,18 @@
+{
+  "raw_rows": 149900,
+  "after_dropna": 149900,
+  "after_valid_label": 149900,
+  "after_clean_empty": 149900,
+  "conflicting_rows_removed": 715,
+  "duplicate_rows_removed": 38374,
+  "final_rows": 110811,
+  "final_label_counts": {
+    "positive": 36735,
+    "negative": 74076
+  },
+  "eval_rows": 110811,
+  "eval_label_counts": {
+    "positive": 36735,
+    "negative": 74076
+  }
+}

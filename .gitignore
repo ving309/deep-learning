@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dữ liệu (file CSV 11.8 MB, tải lại từ Kaggle)
+data/*.csv
+
+# Kết quả sinh ra khi chạy (dự đoán từng câu khá nặng)
+outputs/predictions/
+outputs/eval_data.csv
+outputs/logs/
+*.log
+
+# IDE / hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

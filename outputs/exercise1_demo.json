@@ -1,0 +1,65 @@
+{
+  "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "sentence": "I love this new phone, but the battery life is a bit disappointing.",
+  "tokens": [
+    "[CLS]",
+    "i",
+    "love",
+    "this",
+    "new",
+    "phone",
+    ",",
+    "but",
+    "the",
+    "battery",
+    "life",
+    "is",
+    "a",
+    "bit",
+    "disappointing",
+    ".",
+    "[SEP]"
+  ],
+  "input_ids": [
+    101,
+    1045,
+    2293,
+    2023,
+    2047,
+    3042,
+    1010,
+    2021,
+    1996,
+    6046,
+    2166,
+    2003,
+    1037,
+    2978,
+    15640,
+    1012,
+    102
+  ],
+  "result": {
+    "label": "NEGATIVE",
+    "score": 0.9994493126869202
+  },
+  "all_scores": [
+    {
+      "label": "NEGATIVE",
+      "score": 0.9994493126869202
+    },
+    {
+      "label": "POSITIVE",
+      "score": 0.000550686614587903
+    }
+  ],
+  "label_map": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": null
+  },
+  "versions": {
+    "transformers": "5.23.0",
+    "torch": "2.7.1+cu118"
+  }
+}
